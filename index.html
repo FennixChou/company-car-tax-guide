@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>電動車公司車 vs 個人購買 稅務決策指南（Model Y 2026）</title>
+<style>
+:root{--bg:#F2ECDF;--surface:#FCFAF4;--surface-2:#F7F1E6;--ink:#22271F;--muted:#62665A;--line:#E4DCCB;--primary:#34573B;--primary-strong:#274430;--primary-soft:rgba(52,87,59,.10);--primary-line:rgba(52,87,59,.30);--clay:#8F6234;--warn:#96611B;--danger:#AF4636;}
+@media (prefers-color-scheme:dark){:root{--bg:#15170F;--surface:#1E2016;--surface-2:#24271B;--ink:#ECE9DE;--muted:#9D9B88;--line:#2F3123;--primary:#9BC084;--primary-strong:#B4D49E;--primary-soft:rgba(155,192,132,.14);--primary-line:rgba(155,192,132,.38);--clay:#CB9C6E;--warn:#E0AC5B;--danger:#E0806F;}}
+:root[data-theme="dark"]{--bg:#15170F;--surface:#1E2016;--surface-2:#24271B;--ink:#ECE9DE;--muted:#9D9B88;--line:#2F3123;--primary:#9BC084;--primary-strong:#B4D49E;--primary-soft:rgba(155,192,132,.14);--primary-line:rgba(155,192,132,.38);--clay:#CB9C6E;--warn:#E0AC5B;--danger:#E0806F;}
+:root[data-theme="light"]{--bg:#F2ECDF;--surface:#FCFAF4;--surface-2:#F7F1E6;--ink:#22271F;--muted:#62665A;--line:#E4DCCB;--primary:#34573B;--primary-strong:#274430;--primary-soft:rgba(52,87,59,.10);--primary-line:rgba(52,87,59,.30);--clay:#8F6234;--warn:#96611B;--danger:#AF4636;}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:"Segoe UI","Microsoft JhengHei","PingFang TC","Noto Sans TC",system-ui,sans-serif;font-size:16px;line-height:1.75}
+.wrap{max-width:880px;margin:0 auto;padding:44px 22px}
+header.rpt h1{font-size:1.5rem;font-weight:600;line-height:1.4;margin-bottom:6px}
+header.rpt .sub{color:var(--muted);font-size:.88rem}
+h2{font-size:1.15rem;font-weight:600;margin:38px 0 12px;padding-left:12px;border-left:4px solid var(--primary)}
+h3{font-size:1rem;font-weight:600;margin:20px 0 8px}
+p{margin-bottom:12px}
+a{color:var(--primary);text-decoration:none;border-bottom:1px solid var(--primary-line)}
+a:hover{color:var(--primary-strong)}
+.verdict{border-left:4px solid var(--primary);background:var(--primary-soft);border-radius:0 10px 10px 0;padding:16px 18px;margin:14px 0}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:16px 18px;margin:12px 0;break-inside:avoid}
+.pill{display:inline-block;background:var(--primary-soft);color:var(--primary);border:1px solid var(--primary-line);border-radius:999px;padding:1px 11px;font-size:.76rem;letter-spacing:.03em;vertical-align:2px}
+.pill.warn{background:transparent;color:var(--warn);border-color:var(--warn)}
+.pill.danger{background:transparent;color:var(--danger);border-color:var(--danger)}
+.pill.clay{background:transparent;color:var(--clay);border-color:var(--clay)}
+.tablebox{overflow-x:auto;border:1px solid var(--line);border-radius:10px;margin:14px 0;background:var(--surface)}
+table{border-collapse:collapse;width:100%;min-width:560px}
+th{background:var(--surface-2);color:var(--muted);font-size:.76rem;letter-spacing:.05em;font-weight:600;text-align:left;padding:10px 13px;white-space:nowrap}
+td{padding:11px 13px;border-top:1px solid var(--line);vertical-align:top;font-size:.93rem}
+td.num{font-variant-numeric:tabular-nums;white-space:nowrap}
+.chk{list-style:none;padding-left:0}
+.chk li{padding:6px 0 6px 28px;position:relative;font-size:.95rem;border-top:1px solid var(--line)}
+.chk li:first-child{border-top:none}
+.chk li::before{content:"☐";position:absolute;left:2px;color:var(--primary);font-size:1rem}
+.note{color:var(--muted);font-size:.86rem}
+ul,ol{padding-left:22px;margin-bottom:12px}
+li{margin-bottom:6px}
+.big{font-size:1.35rem;font-weight:700;color:var(--primary);font-variant-numeric:tabular-nums}
+.disc{background:var(--surface-2);border:1px solid var(--warn);border-radius:10px;padding:14px 16px;margin:16px 0;font-size:.9rem}
+.disc b{color:var(--warn)}
+footer{margin-top:44px;padding-top:16px;border-top:1px solid var(--line);color:var(--muted);font-size:.84rem}
+.toggle{position:fixed;top:14px;right:14px;background:var(--surface);border:1px solid var(--line);border-radius:8px;color:var(--muted);padding:4px 12px;font-size:.76rem;cursor:pointer}
+</style>
+</head>
+<body>
+<button class="toggle" onclick="var r=document.documentElement;r.dataset.theme=r.dataset.theme==='dark'?'light':'dark'">深/淺色</button>
+<div class="wrap">
+
+<header class="rpt">
+  <h1>電動車「公司車 vs 個人購買」稅務決策指南</h1>
+  <div class="sub">以 Tesla Model Y 2026 年式（約 211 萬）為例｜適用對象：小型室內裝修有限公司｜查證日 2026-07-20（現行法規）</div>
+</header>
+
+<div class="disc" style="margin-top:16px">
+  <b>先講清楚：</b>本報告由 AI 查證現行法規整理，非會計師／稅務代理人意見。稅務數字為依法源試算之估計、已標來源，<b>正式決策與申報前務必請貴公司的記帳士／會計師依實際帳務核算確認</b>。文中兩處標「待精算」的項目（貨物稅超額實額、充電樁投抵）尤需專業核實。
+</div>
+
+<h2>一、結論先行</h2>
+<div class="verdict">
+  <p><b>不是「一定要」或「一定不要」，取決於三個條件——三個都成立才划算：</b></p>
+  <ol style="margin-bottom:8px">
+    <li><b>公司持續有足額獲利</b>：折舊與養車費用要抵稅，前提是當年度有夠多「應稅所得」可扣。獲利有限（課稅所得接近 12 萬免稅門檻）的小公司，抵不到多少，等於白繳養車開銷。</li>
+    <li><b>車真的用於業務</b>：跑案場、載客戶、送料。國稅局會查「是否確供營業使用」，私用部分會被剔除折舊費用＋最高 2 倍罰鍰；負責人長期私用還可能被當成盈餘分配課個人所得。</li>
+    <li><b>公司拿得出資金</b>：資本額不高卻買 211 萬車，資金來源（公司現金或股東往來）要先安排好。</li>
+  </ol>
+  <p style="margin-bottom:0"><b>關鍵認知：電動車的三大稅優（免牌照稅、免燃料費、貨物稅部分免）公司或個人買都一樣、不影響這個選擇。</b>真正的差別只在「公司能折舊＋列費用抵稅，個人完全不能」。若公司獲利有限，<b>「純營業租賃」</b>（見第六節）往往比買斷更單純划算，建議一併比較。</p>
+</div>
+
+<h2>二、一分鐘速覽：公司車 vs 個人，差在哪</h2>
+<div class="tablebox"><table>
+  <thead><tr><th>項目</th><th>登記公司名下（公司車）</th><th>個人名下</th></tr></thead>
+  <tbody>
+    <tr><td>電動車三大稅優<br><span class="note">牌照稅/燃料費/貨物稅</span></td><td colspan="2" style="text-align:center"><b>兩者完全相同</b>（減免依「車是純電」，與車主是誰無關）</td></tr>
+    <tr><td>折舊抵稅</td><td class="num">✅ 5 年約可抵 <b>35 萬</b> 稅（需有應稅所得）</td><td>❌ 個人自用車不能折舊</td></tr>
+    <tr><td>養車費用列支<br><span class="note">保險/充電/維修/停車/過路</span></td><td>✅ 可列公司費用抵稅（需憑證＋業務相關）</td><td>❌ 不能抵</td></tr>
+    <tr><td>5% 購車營業稅（約 10 萬）</td><td class="num">拿不回（客車進項不得扣抵）</td><td class="num">同樣內含、拿不回</td></tr>
+    <tr><td>國稅局查核風險</td><td><span class="pill danger">有</span> 須證明營業使用、留行車紀錄</td><td><span class="pill">無</span> 純私人財產</td></tr>
+    <tr><td>資金與帳務</td><td>需安排資金來源、每年帳務處理</td><td>單純</td></tr>
+    <tr><td>日後賣車/過戶個人</td><td>公司須開統一發票報 5% 營業稅；個人付監理過戶規費（<b>汽車無契稅</b>）</td><td>單純民間過戶</td></tr>
+  </tbody>
+</table></div>
+
+<h2>三、電動車 2026 稅優現況（公司／個人皆適用）</h2>
+<p>好消息：三項優惠已於 2025-12 修法<b>展延到 2030(民國119)年底</b>，2026 年沒有任何一項落日。但貨物稅有上限、關稅無減免，Model Y 不是「完全零稅」。</p>
+<div class="tablebox"><table>
+  <thead><tr><th>稅費</th><th>2026 現況</th><th>對 Model Y（約 211 萬）的意義</th></tr></thead>
+  <tbody>
+    <tr><td>使用牌照稅</td><td><span class="pill">完全免徵</span> 展延至 2030/12/31，無金額或馬力上限</td><td>每年省約 2.8–4.6 萬（依馬力級距，2030 後若恢復才課）</td></tr>
+    <tr><td>汽車燃料使用費</td><td><span class="pill">完全免徵</span> 展延至 2030；2026/6「正名」非開徵新稅</td><td>每年省約數千元</td></tr>
+    <tr><td>貨物稅</td><td><span class="pill warn">部分免</span> 免徵以「<b>完稅價格</b> 140 萬」計之稅額為限，超過部分照課</td><td>140 萬是<b>完稅價</b>非零售價（完稅價低於售價）；Model Y 完稅價是否逾 140 萬<b>需查證</b>，未逾則全免、逾額才課（待精算）</td></tr>
+    <tr><td>進口關稅</td><td><span class="pill danger">無 EV 減免</span> 一般客車 17.5%</td><td>Model Y 為<b>德國製</b>，2026 台美零關稅（僅美製）<b>不適用</b>，仍全額 17.5%</td></tr>
+  </tbody>
+</table></div>
+<p class="note">上述關稅與貨物稅已含在 Tesla 公告售價內（買方不需另繳），列此是讓你了解「211 萬車價的稅組成」，非額外支出。</p>
+
+<h2>四、公司車的稅務利與弊</h2>
+<div class="card">
+  <h3>✅ 利：折舊 + 費用列支（公司獨有）</h3>
+  <ul style="margin-bottom:0">
+    <li><b>折舊</b>：營利事業自用小客車折舊「成本上限 250 萬」（《營所稅查核準則》§95），<b>211 萬在上限內、可全額提列折舊</b>。耐用年限 5 年、平均法，殘值＝成本÷6≈35.2 萬，每年折舊≈(211−35.2)/5≈<b>35.2 萬</b>。</li>
+    <li><b>費用列支</b>：公司車的保險費、充電費、維修保養、牌照稅、停車費、過路費，取得合法憑證＋與業務相關即可列營業費用。</li>
+    <li>營所稅率最高 20%（課稅所得 12 萬以下免徵，超過起課、20 萬以上全額按 20%）；折舊與費用都是「稅前扣除」，等於省下扣除額 ×（最高）20% 的稅。</li>
+  </ul>
+</div>
+<div class="card">
+  <h3>⚠️ 弊與風險</h3>
+  <ul style="margin-bottom:0">
+    <li><b>5% 進項不能扣抵</b>：9 人座以下自用客車，購車 5% 營業稅（約 10 萬）依《營業稅法》§19 不得扣抵——這筆錢公司買也拿不回。</li>
+    <li><b>實質營業使用查核</b>：國稅局依實際使用／出資比例剔除非營業部分，補稅外加最高 2 倍罰鍰（實務有合資購車私用被剔除 40 萬折舊＋12 萬修繕的案例）。</li>
+    <li><b>負責人／股東私用</b>：長期無償私用公司車，可能被定性為盈餘分配（視同股利）或酬勞，併入個人所得課稅。<b>務必留派車單／里程紀錄佐證業務用途。</b></li>
+    <li><b>小公司吃不到折舊</b>：折舊要有應稅所得才扣得到；獲利有限時，35 萬折舊抵不了多少稅。</li>
+  </ul>
+</div>
+
+<h2>五、211 萬車 · 五年節稅試算</h2>
+<p class="note">以下為<b>「公司持續有足額應稅所得」前提下</b>的潛在節稅估計；獲利不足時實際效益會打折。金額為試算，須會計師依實際帳務核算。</p>
+<div class="tablebox"><table>
+  <thead><tr><th>項目</th><th>計算</th><th>5 年潛在節稅</th></tr></thead>
+  <tbody>
+    <tr><td>折舊抵稅</td><td class="num">年折舊 35.2 萬 × 20% ≈ 7 萬/年 × 5 年</td><td class="num"><b>≈ 35 萬</b></td></tr>
+    <tr><td>養車費用列支</td><td class="num">估 6–10 萬/年 × 20% ≈ 1.2–2 萬/年 × 5 年</td><td class="num">≈ 6–10 萬</td></tr>
+    <tr><td>個人購車（對照）</td><td>無任何稅務抵減</td><td class="num">0</td></tr>
+  </tbody>
+</table></div>
+<p>公司車 5 年潛在總節稅 <span class="big">約 40–45 萬</span>（折舊約 35 萬＋費用約 6–10 萬，前提：持續足額獲利＋真跑業務＋留紀錄）。<br>
+<span class="note">扣掉風險與帳務成本後的「淨效益」才是真正該比的數字——若公司每年課稅所得吸收不了 35 萬折舊，這數字會大幅縮水。</span></p>
+
+<h2>六、決策建議（對號入座）</h2>
+<div class="card">
+  <p><span class="pill">建議登記公司車</span> 若你符合：公司穩定獲利（課稅所得每年有 35–45 萬以上餘裕可扣）＋車主要用於業務＋願意留行車紀錄。5 年約省 40–45 萬稅，划算。</p>
+</div>
+<div class="card">
+  <p><span class="pill warn">建議個人購買</span> 若你符合：公司獲利有限／接近免稅級距，或這台車其實主要是自己開。買公司車省不到多少稅，反而多養車開銷＋查核風險，不如個人單純持有。</p>
+</div>
+<div class="card">
+  <p><span class="pill clay">值得一併比較：純營業租賃</span> 對小型／獲利不穩的公司常更划算——<b>租金的進項營業稅可以扣抵</b>（買斷的購車 5% 不能）、<b>沒有折舊上限與私用認定的困擾</b>、不必一次拿出 211 萬。建議請會計師把「買斷 vs 營業租賃」用你公司的實際獲利各試算一次再拍板。</p>
+</div>
+
+<h2>七、公司名義購車 · 手續流程與文件</h2>
+<h3>流程</h3>
+<ol>
+  <li><b>訂車簽約／發票</b>：以公司抬頭＋統一編號下單，統一發票開立公司抬頭統編（Tesla 線上下單的公司購車與發票細節，需向 Tesla 展間或客服確認）；付款走公司帳戶／公司卡以利憑證勾稽。</li>
+  <li><b>領牌登記（監理站）</b>：車主登記為公司；車輛相關文件多由經銷商隨車備妥。</li>
+  <li><b>投保</b>：強制險＋任意險以公司為要保人／被保險人（領牌須附效期 30 日以上強制險）。</li>
+  <li><b>後續</b>：行照登記公司；使用牌照稅／燃料費以公司為納稅義務人（EV 目前皆免徵）。</li>
+</ol>
+<h3>領牌文件清單（公司需備）</h3>
+<ul class="chk">
+  <li>公司登記證明文件（設立／變更登記表，或商工登記公示資料）</li>
+  <li>公司統一編號</li>
+  <li>公司大小章（公司章＋負責人章）</li>
+  <li>最近一期營業稅繳納證明影本（部分監理站要求）</li>
+  <li>委託他人辦理者：委託書＋受託人身分證</li>
+</ul>
+<h3>車輛文件（多由經銷商備妥，確認齊全即可）</h3>
+<ul class="chk">
+  <li>新領牌照登記書 2 份（蓋公司大小章）</li>
+  <li>出廠證明或進口證明書</li>
+  <li>貨物稅完稅（或免稅）證明</li>
+  <li>統一發票</li>
+  <li>防竊辨識碼完工證明、車輛型式安全審驗合格證明</li>
+  <li>強制汽車責任保險證（效期 30 日以上）</li>
+</ul>
+<p class="note">規費約 1,250 元（檢驗＋號牌＋行照，依車型略異）。送件前可上監理服務網 mvdis.gov.tw 選「新領牌照」查各站最新清單，或電 0800-231035 確認。</p>
+
+<h2>八、風險與注意事項</h2>
+<ul>
+  <li><b>留業務使用證據</b>：派車單、里程紀錄、業務行程對照——被查時這是折舊費用能否認列的關鍵。</li>
+  <li><b>公司資料須最新</b>：公司地址／負責人異動未同步商工登記會卡件；印章須與留存大小章一致。</li>
+  <li><b>養車開銷是真實成本</b>：保險、輪胎、保養、充電、停車每年固定支出，別只看節稅、忽略持有成本。</li>
+  <li><b>資金安排</b>：資本額不高卻買 211 萬車，先規劃好資金來源（現金或股東往來），避免帳務問題。</li>
+</ul>
+
+<h2>九、兩處待精算 ＋ 免責</h2>
+<div class="card">
+  <ul style="margin-bottom:0">
+    <li><b>貨物稅（完稅價 vs 售價）</b>：140 萬上限是「<b>完稅價格</b>」而非零售價，完稅價通常低於售價——Model Y 完稅價是否逾 140 萬，需 Tesla 報價單／財政部關務署核算；<b>未逾則貨物稅全免、逾額部分才課</b>，本報告無法直接給精確數字。</li>
+    <li><b>充電樁稅務</b>：企業設充電樁能否適用《產業創新條例》§10-1 投資抵減（支出≥100 萬抵營所稅）未見明文，建議洽經濟部產業發展署；地方政府另有社區充電設備補助（台北上限 25 萬、桃園加碼 10 萬、高雄最高 30 萬等）。</li>
+  </ul>
+</div>
+<div class="disc">
+  <b>免責聲明：</b>本報告為 AI 依 2026-07-20 現行法規查證整理，供決策參考，<b>非會計師／稅務代理人之正式意見</b>。稅法適用因個案帳務、股權結構、實際使用情形而異；正式購車、入帳與申報前，<b>請務必委由貴公司記帳士／會計師核算確認</b>。稅率、減免期限與金額上限日後可能修法變動，屆時以最新法規為準。
+</div>
+
+<h2>十、資料來源（皆查證於 2026-07-20）</h2>
+<ul class="note">
+  <li>《加值型及非加值型營業稅法》§19（客車進項不得扣抵）— <a href="https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=G0340080&flno=19">全國法規資料庫</a></li>
+  <li>《營利事業所得稅查核準則》§95（折舊成本上限 250 萬）— <a href="https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=G0340051&flno=95">全國法規資料庫</a></li>
+  <li>《使用牌照稅法》§5（電動車免徵展延至 2030）— <a href="https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=G0340095&flno=5">全國法規資料庫</a></li>
+  <li>《貨物稅條例》§12-3（電動小客車免徵上限 140 萬完稅價）— <a href="https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=G0340076&flno=12-3">全國法規資料庫</a></li>
+  <li>固定資產耐用年數表（小客車 5 年）；財政部稅務入口網（營所稅率 20%、乘人小客車折舊）；交通部公路局（新領牌照應備文件）；監理服務網 mvdis.gov.tw</li>
+  <li>電動車三大稅優展延：2025-12-23 立法院三讀、2025-12-30 總統公布（各法規現行條文）。</li>
+</ul>
+
+<footer>電動車公司車 vs 個人購買 稅務決策指南｜以 Model Y 2026 為例｜查證日 2026-07-20｜本報告非會計師意見，決策前請會計師確認｜稅制可能修法變動</footer>
+</div>
+</body>
+</html>
